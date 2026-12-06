@@ -1,55 +1,485 @@
 {
-  "generatedAt": "2026-12-06T17:10:17.724Z",
+  "generatedAt": "2026-12-06T17:36:31.178Z",
   "projects": [
     {
-      "provider": "Vercel",
-      "name": "evisum",
-      "title": "eVisum",
-      "category": "WEB APP",
-      "description": "Vize süreçleri için dijital çözüm.",
-      "url": "https://evisum.vercel.app",
-      "repo": "https://github.com/kayacuneyd/evisum",
-      "createdAt": null
+      "provider": "Netlify",
+      "name": "silayolumuz2026",
+      "title": "silayolumuz2026",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://silayolumuz2026.netlify.app",
+      "repo": "https://github.com/kayacuneyd/ytvideos-ui",
+      "createdAt": "2026-03-19T23:31:34.049Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "bayrambasaran",
+      "title": "bayrambasaran",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://bayrambasaran.netlify.app",
+      "repo": "https://github.com/kayacuneyd/bayram-basaran-portfolio",
+      "createdAt": "2025-11-13T12:24:43.654Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "alinainnenausbau",
+      "title": "alinainnenausbau",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://alinainnenausbau.netlify.app",
+      "repo": "https://github.com/kayacuneyd/alina-innen-und-ausbau",
+      "createdAt": "2025-11-11T13:04:49.409Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "barbershop-website-sample",
+      "title": "barbershop-website-sample",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://barbershop-website-sample.netlify.app",
+      "repo": "https://github.com/kayacuneyd/candemir-sample-website",
+      "createdAt": "2025-11-11T11:52:24.868Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "lemon-time",
+      "title": "lemon-time",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://lemon-time.netlify.app",
+      "repo": "https://github.com/kayacuneyd/lemon-time",
+      "createdAt": "2025-11-09T03:45:10.772Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "bonusnakliyat",
+      "title": "bonusnakliyat",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://bonusnakliyat.netlify.app",
+      "repo": "https://github.com/kayacuneyd/bonusnakliyat",
+      "createdAt": "2025-11-08T21:05:41.269Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "superlative-tanuki-79279a",
+      "title": "superlative-tanuki-79279a",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://superlative-tanuki-79279a.netlify.app",
+      "repo": "https://github.com/kayacuneyd/kelime-ogren",
+      "createdAt": "2025-10-27T23:54:32.746Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "egalaw",
+      "title": "egalaw",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://egalaw.netlify.app",
+      "repo": "https://github.com/kayacuneyd/avezgigurcihanaltakan",
+      "createdAt": "2025-10-26T01:42:06.109Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "dijitalmercek",
+      "title": "dijitalmercek",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://dijitalmercek.netlify.app",
+      "repo": "https://github.com/kayacuneyd/dijitalmercek",
+      "createdAt": "2025-10-22T21:14:25.174Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "ck-resume-builder",
+      "title": "ck-resume-builder",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://resume.kayacuneyt.com",
+      "repo": "https://github.com/kayacuneyd/resume-builder",
+      "createdAt": "2025-10-19T20:19:33.659Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "kunstrasenfussball",
+      "title": "kunstrasenfussball",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://kunstrasenfussball.netlify.app",
+      "repo": "https://github.com/kayacuneyd/astropitchteam",
+      "createdAt": "2025-04-29T16:02:41.052Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "duslermenu",
+      "title": "duslermenu",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://duslermenu.netlify.app",
+      "repo": "https://github.com/kayacuneyd/menu-qr",
+      "createdAt": "2025-01-20T19:40:13.591Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "wondrous-marshmallow-59814f",
+      "title": "wondrous-marshmallow-59814f",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://wondrous-marshmallow-59814f.netlify.app",
+      "repo": "https://github.com/kayacuneyd/ckcss-framework",
+      "createdAt": "2024-10-19T23:16:31.569Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "kayacuneyt",
+      "title": "kayacuneyt",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://kayacuneyt.netlify.app",
+      "repo": "https://github.com/kayacuneyd/my-components",
+      "createdAt": "2024-09-26T23:03:17.632Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "quickmailnk",
+      "title": "quickmailnk",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://quickmail.kayacuneyt.com",
+      "repo": "https://github.com/kayacuneyd/reactmailto",
+      "createdAt": "2024-05-19T22:02:09.974Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "evisaturkey",
+      "title": "evisaturkey",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://evisaturkey.netlify.app",
+      "repo": "https://github.com/kayacuneyd/evize-sorgu",
+      "createdAt": "2024-03-08T12:34:42.866Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "kayaheadlesswp",
+      "title": "kayaheadlesswp",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://kayaheadlesswp.netlify.app",
+      "repo": "https://github.com/kayacuneyd/headlesscms-react",
+      "createdAt": "2023-06-13T23:04:03.161Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "kayamovielist",
+      "title": "kayamovielist",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://kayamovielist.netlify.app",
+      "repo": "https://github.com/kayacuneyd/movielistland",
+      "createdAt": "2023-06-11T22:54:31.672Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "headlessbuyutechaber",
+      "title": "headlessbuyutechaber",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://headlessbuyutechaber.netlify.app",
+      "repo": "https://github.com/kayacuneyd/wp-blog-next",
+      "createdAt": "2023-06-08T18:20:00.380Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "arifkayacan",
+      "title": "arifkayacan",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://arifkayacan.com",
+      "repo": "https://github.com/kayacuneyd/react-videograppher",
+      "createdAt": "2023-05-01T22:47:11.761Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "portfolio-exampleck",
+      "title": "portfolio-exampleck",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://portfolio-exampleck.netlify.app",
+      "repo": "https://github.com/kayacuneyd/react-portfolio-try",
+      "createdAt": "2023-01-22T15:41:43.449Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "kaya-shopify-marketingpage",
+      "title": "kaya-shopify-marketingpage",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://kaya-shopify-marketingpage.netlify.app",
+      "repo": "https://github.com/kayacuneyd/shopify-clone",
+      "createdAt": "2022-05-12T16:59:00.874Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "cuneytkaya-dev",
+      "title": "cuneytkaya-dev",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://cuneytkaya.dev",
+      "repo": "https://github.com/kayacuneyd/dev-portfolio",
+      "createdAt": "2022-04-24T00:16:33.195Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "visarequirements",
+      "title": "visarequirements",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://visarequirements.netlify.app",
+      "repo": "https://github.com/kayacuneyd/visa-requirements-list",
+      "createdAt": "2022-04-13T17:58:08.805Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "kayasvelteweather",
+      "title": "kayasvelteweather",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://kayasvelteweather.netlify.app",
+      "repo": "https://github.com/kayacuneyd/weather-app",
+      "createdAt": "2022-02-27T15:36:31.803Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "ckayae-wallet",
+      "title": "ckayae-wallet",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://ckayae-wallet.netlify.app",
+      "repo": "https://github.com/kayacuneyd/ewallet",
+      "createdAt": "2022-02-13T21:57:05.849Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "ck-neos-youtubepartlyclone",
+      "title": "ck-neos-youtubepartlyclone",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://ck-neos-youtubepartlyclone.netlify.app",
+      "repo": "https://github.com/kayacuneyd/yt-deneme",
+      "createdAt": "2022-01-24T22:32:50.496Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "fervent-sinoussi-c2a481",
+      "title": "fervent-sinoussi-c2a481",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://fervent-sinoussi-c2a481.netlify.app",
+      "repo": "https://github.com/kayacuneyd/my-svelte-project",
+      "createdAt": "2021-11-02T22:02:42.355Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "kaya-erazorstore",
+      "title": "kaya-erazorstore",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://kaya-erazorstore.netlify.app",
+      "repo": null,
+      "createdAt": "2021-10-13T19:54:42.304Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "dilangunes",
+      "title": "dilangunes",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://dilangunes.netlify.app",
+      "repo": "https://github.com/kayacuneyd/dilan-portfolio",
+      "createdAt": "2021-09-29T13:41:17.038Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "cueneytkaya",
+      "title": "cueneytkaya",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://cueneytkaya.netlify.app",
+      "repo": "https://github.com/kayacuneyd/realish-portfolio",
+      "createdAt": "2021-09-14T23:50:48.141Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "kayacuneytsvelteportfolio",
+      "title": "kayacuneytsvelteportfolio",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://kayacuneytsvelteportfolio.netlify.app",
+      "repo": "https://github.com/kayacuneyd/portfolio-deneme",
+      "createdAt": "2021-09-13T23:25:12.170Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "kayacrudwithsvelte",
+      "title": "kayacrudwithsvelte",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://kayacrudwithsvelte.netlify.app",
+      "repo": "https://github.com/kayacuneyd/crud-deneme",
+      "createdAt": "2021-09-01T00:41:53.256Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "kayabudgetcalculator",
+      "title": "kayabudgetcalculator",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://kayabudgetcalculator.netlify.app",
+      "repo": "https://github.com/kayacuneyd/kayacalculator",
+      "createdAt": "2021-08-21T00:27:13.728Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "kayascoreboard",
+      "title": "kayascoreboard",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://kayascoreboard.netlify.app",
+      "repo": "https://github.com/kayacuneyd/svelte-scoreboard",
+      "createdAt": "2021-08-01T17:22:06.872Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "kayacoinseeker",
+      "title": "kayacoinseeker",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://kayacoinseeker.netlify.app",
+      "repo": "https://github.com/kayacuneyd/CoinSeeker",
+      "createdAt": "2021-05-05T22:55:56.234Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "whatskayasguessnumber",
+      "title": "whatskayasguessnumber",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://whatskayasguessnumber.netlify.app",
+      "repo": "https://github.com/kayacuneyd/guessGame",
+      "createdAt": "2021-04-24T13:25:57.200Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "kayarandomusergenerator",
+      "title": "kayarandomusergenerator",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://kayarandomusergenerator.netlify.app",
+      "repo": "https://github.com/kayacuneyd/randomUserGenerator",
+      "createdAt": "2021-04-06T20:49:59.058Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "kayacurrencyconverter",
+      "title": "kayacurrencyconverter",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://kayacurrencyconverter.netlify.app",
+      "repo": "https://github.com/kayacuneyd/fourthProject",
+      "createdAt": "2021-02-11T17:13:58.785Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "guzelligigetirenadam",
+      "title": "guzelligigetirenadam",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://guzelligigetirenadam.netlify.app",
+      "repo": "https://github.com/kayacuneyd/thirdProject",
+      "createdAt": "2021-02-11T14:39:02.137Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "saloonkayaseatselector",
+      "title": "saloonkayaseatselector",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://saloonkayaseatselector.netlify.app",
+      "repo": "https://github.com/kayacuneyd/moviesaloonseatselector",
+      "createdAt": "2021-01-12T21:40:20.475Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "iletisimformum",
+      "title": "iletisimformum",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://iletisimformum.netlify.app",
+      "repo": "https://github.com/kayacuneyd/vanillajavasicript1",
+      "createdAt": "2020-12-29T10:17:18.075Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "kayacuneytportfolio",
+      "title": "kayacuneytportfolio",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://kayacuneytportfolio.netlify.app",
+      "repo": "https://github.com/kayacuneyd/my-porfolio-portfolio",
+      "createdAt": "2020-12-19T19:29:19.916Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "kayasfirsttailwindproject",
+      "title": "kayasfirsttailwindproject",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://kayasfirsttailwindproject.netlify.app",
+      "repo": "https://github.com/kayacuneyd/firsttailwindcss",
+      "createdAt": "2020-12-17T23:25:33.051Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "nervous-liskov-d6cbd1",
+      "title": "nervous-liskov-d6cbd1",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://nervous-liskov-d6cbd1.netlify.app",
+      "repo": "https://github.com/kayacuneyd/kayaweightconverter",
+      "createdAt": "2019-11-08T22:23:32.400Z"
+    },
+    {
+      "provider": "Netlify",
+      "name": "myverypeace",
+      "title": "myverypeace",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://myverypeace.netlify.app",
+      "repo": null,
+      "createdAt": "2019-08-01T01:30:21.252Z"
     },
     {
       "provider": "Vercel",
-      "name": "kateknoloji",
-      "title": "KA Teknoloji",
-      "category": "KURUMSAL",
-      "description": "Teknoloji şirketi için kurumsal web sitesi.",
-      "url": "https://kateknoloji.vercel.app",
-      "repo": "https://github.com/kayacuneyd/KAteknoloji-website",
-      "createdAt": null
+      "name": "ergo-uguz-redesign",
+      "title": "ergo-uguz-redesign",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://ergo-uguz-redesign.vercel.app",
+      "repo": "https://github.com/kayacuneyd/ergodeneme",
+      "createdAt": 1793881855282
     },
     {
       "provider": "Vercel",
-      "name": "kaya-mailto-link-generator",
-      "title": "Mailto Generator",
-      "category": "ARAÇ",
-      "description": "Özelleştirilebilir e-posta bağlantıları oluştur.",
-      "url": "https://kaya-mailto-link-generator.vercel.app",
-      "repo": "https://github.com/kayacuneyd/kaya-mailto-link-generator",
-      "createdAt": null
-    },
-    {
-      "provider": "Vercel",
-      "name": "react-visumreq",
-      "title": "React VisumReq",
-      "category": "WEB APP",
-      "description": "Vize gereksinimlerini keşfetmeye yardımcı uygulama.",
-      "url": "https://react-visumreq.vercel.app",
-      "repo": "https://github.com/kayacuneyd/react-visumreq",
-      "createdAt": null
-    },
-    {
-      "provider": "Vercel",
-      "name": "kissler",
-      "title": "Kissler",
-      "category": "KURUMSAL",
-      "description": "Marka için modern web deneyimi.",
-      "url": "https://kissler.vercel.app",
-      "repo": "https://github.com/kayacuneyd/kissler",
-      "createdAt": null
+      "name": "mapofus",
+      "title": "mapofus",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://mapofus.vercel.app",
+      "repo": "https://github.com/kayacuneyd/mapofus",
+      "createdAt": 1764721715408
     },
     {
       "provider": "Vercel",
@@ -59,7 +489,77 @@
       "description": "Şef ve mutfak dünyasına özel kişisel site.",
       "url": "https://chefzelalonurcan.vercel.app",
       "repo": "https://github.com/kayacuneyd/chef-zelal-onurcan",
-      "createdAt": null
+      "createdAt": 1764080453608
+    },
+    {
+      "provider": "Vercel",
+      "name": "ck-web-ranking",
+      "title": "ck-web-ranking",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://ck-web-ranking.vercel.app",
+      "repo": "https://github.com/kayacuneyd/web-ranking",
+      "createdAt": 1716643943249
+    },
+    {
+      "provider": "Vercel",
+      "name": "kaya-mailto-link-generator",
+      "title": "Mailto Generator",
+      "category": "ARAÇ",
+      "description": "Özelleştirilebilir e-posta bağlantıları oluştur.",
+      "url": "https://kaya-mailto-link-generator.vercel.app",
+      "repo": "https://github.com/kayacuneyd/kaya-mailto-link-generator",
+      "createdAt": 1715945761433
+    },
+    {
+      "provider": "Vercel",
+      "name": "react-company-landingpage",
+      "title": "react-company-landingpage",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://react-company-landingpage.vercel.app",
+      "repo": "https://github.com/kayacuneyd/react-portfolio-3",
+      "createdAt": 1679254786295
+    },
+    {
+      "provider": "Vercel",
+      "name": "react-visumreq",
+      "title": "React VisumReq",
+      "category": "WEB APP",
+      "description": "Vize gereksinimlerini keşfetmeye yardımcı uygulama.",
+      "url": "https://react-visumreq.vercel.app",
+      "repo": "https://github.com/kayacuneyd/react-visumreq",
+      "createdAt": 1678028765588
+    },
+    {
+      "provider": "Vercel",
+      "name": "evisum",
+      "title": "eVisum",
+      "category": "WEB APP",
+      "description": "Vize süreçleri için dijital çözüm.",
+      "url": "https://evisum.vercel.app",
+      "repo": "https://github.com/kayacuneyd/evisum",
+      "createdAt": 1677364178647
+    },
+    {
+      "provider": "Vercel",
+      "name": "kateknoloji",
+      "title": "KA Teknoloji",
+      "category": "KURUMSAL",
+      "description": "Teknoloji şirketi için kurumsal web sitesi.",
+      "url": "https://kateknoloji.vercel.app",
+      "repo": "https://github.com/kayacuneyd/KAteknoloji-website",
+      "createdAt": 1675637034662
+    },
+    {
+      "provider": "Vercel",
+      "name": "react-portfolio-try",
+      "title": "react-portfolio-try",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://react-portfolio-try.vercel.app",
+      "repo": "https://github.com/kayacuneyd/react-portfolio-try",
+      "createdAt": 1674406731022
     }
   ],
   "repos": [
