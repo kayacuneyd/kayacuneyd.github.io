@@ -35,6 +35,15 @@
       "description": "Hava durumuna göre kıyafet önerisi sunan Vue uygulaması. Open-Meteo ile anahtarsız şehir araması, hata durumları ve otomatik testler içerir.",
       "url": "https://kayacuneyd.github.io/bugun-ne-giyeyim/",
       "repo": "https://github.com/kayacuneyd/bugun-ne-giyeyim"
+    },
+    {
+      "name": "kunstrasenfussball",
+      "title": "Kunstrasenfussball",
+      "category": "VANILLA JS",
+      "provider": "CANLI DEMO",
+      "description": "Halı saha oyuncularını iki dengeli takıma ayıran araç. Güvenli metin gösterimi, otomatik testler ve Netlify dağıtımı içerir.",
+      "url": "https://kunstrasenfussball.netlify.app/",
+      "repo": "https://github.com/kayacuneyd/kunstrasenfussball"
     }
   ]
 }
