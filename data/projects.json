@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-06T17:36:31.178Z",
+  "generatedAt": "2026-12-06T17:46:47.806Z",
   "projects": [
+    {
+      "provider": "Vercel",
+      "name": "ergo-uguz-redesign",
+      "title": "ergo-uguz-redesign",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://ergo-uguz-redesign.vercel.app",
+      "repo": "https://github.com/kayacuneyd/ergodeneme",
+      "createdAt": "2026-11-05T12:30:55.282Z"
+    },
     {
       "provider": "Netlify",
       "name": "silayolumuz2026",
@@ -10,6 +20,26 @@
       "url": "https://silayolumuz2026.netlify.app",
       "repo": "https://github.com/kayacuneyd/ytvideos-ui",
       "createdAt": "2026-03-19T23:31:34.049Z"
+    },
+    {
+      "provider": "Vercel",
+      "name": "mapofus",
+      "title": "mapofus",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://mapofus.vercel.app",
+      "repo": "https://github.com/kayacuneyd/mapofus",
+      "createdAt": "2025-12-03T00:28:35.408Z"
+    },
+    {
+      "provider": "Vercel",
+      "name": "chefzelalonurcan",
+      "title": "Chef Zelal Onurcan",
+      "category": "PORTFOLYO",
+      "description": "Şef ve mutfak dünyasına özel kişisel site.",
+      "url": "https://chefzelalonurcan.vercel.app",
+      "repo": "https://github.com/kayacuneyd/chef-zelal-onurcan",
+      "createdAt": "2025-11-25T14:20:53.608Z"
     },
     {
       "provider": "Netlify",
@@ -142,6 +172,16 @@
       "createdAt": "2024-09-26T23:03:17.632Z"
     },
     {
+      "provider": "Vercel",
+      "name": "ck-web-ranking",
+      "title": "ck-web-ranking",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://ck-web-ranking.vercel.app",
+      "repo": "https://github.com/kayacuneyd/web-ranking",
+      "createdAt": "2024-05-25T13:32:23.249Z"
+    },
+    {
       "provider": "Netlify",
       "name": "quickmailnk",
       "title": "quickmailnk",
@@ -150,6 +190,16 @@
       "url": "https://quickmail.kayacuneyt.com",
       "repo": "https://github.com/kayacuneyd/reactmailto",
       "createdAt": "2024-05-19T22:02:09.974Z"
+    },
+    {
+      "provider": "Vercel",
+      "name": "kaya-mailto-link-generator",
+      "title": "Mailto Generator",
+      "category": "ARAÇ",
+      "description": "Özelleştirilebilir e-posta bağlantıları oluştur.",
+      "url": "https://kaya-mailto-link-generator.vercel.app",
+      "repo": "https://github.com/kayacuneyd/kaya-mailto-link-generator",
+      "createdAt": "2024-05-17T11:36:01.433Z"
     },
     {
       "provider": "Netlify",
@@ -200,6 +250,56 @@
       "url": "https://arifkayacan.com",
       "repo": "https://github.com/kayacuneyd/react-videograppher",
       "createdAt": "2023-05-01T22:47:11.761Z"
+    },
+    {
+      "provider": "Vercel",
+      "name": "react-company-landingpage",
+      "title": "react-company-landingpage",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://react-company-landingpage.vercel.app",
+      "repo": "https://github.com/kayacuneyd/react-portfolio-3",
+      "createdAt": "2023-03-19T19:39:46.295Z"
+    },
+    {
+      "provider": "Vercel",
+      "name": "react-visumreq",
+      "title": "React VisumReq",
+      "category": "WEB APP",
+      "description": "Vize gereksinimlerini keşfetmeye yardımcı uygulama.",
+      "url": "https://react-visumreq.vercel.app",
+      "repo": "https://github.com/kayacuneyd/react-visumreq",
+      "createdAt": "2023-03-05T15:06:05.588Z"
+    },
+    {
+      "provider": "Vercel",
+      "name": "evisum",
+      "title": "eVisum",
+      "category": "WEB APP",
+      "description": "Vize süreçleri için dijital çözüm.",
+      "url": "https://evisum.vercel.app",
+      "repo": "https://github.com/kayacuneyd/evisum",
+      "createdAt": "2023-02-25T22:29:38.647Z"
+    },
+    {
+      "provider": "Vercel",
+      "name": "kateknoloji",
+      "title": "KA Teknoloji",
+      "category": "KURUMSAL",
+      "description": "Teknoloji şirketi için kurumsal web sitesi.",
+      "url": "https://kateknoloji.vercel.app",
+      "repo": "https://github.com/kayacuneyd/KAteknoloji-website",
+      "createdAt": "2023-02-05T22:43:54.662Z"
+    },
+    {
+      "provider": "Vercel",
+      "name": "react-portfolio-try",
+      "title": "react-portfolio-try",
+      "category": "WEB PROJESİ",
+      "description": "Canlı dağıtım.",
+      "url": "https://react-portfolio-try.vercel.app",
+      "repo": "https://github.com/kayacuneyd/react-portfolio-try",
+      "createdAt": "2023-01-22T16:58:51.022Z"
     },
     {
       "provider": "Netlify",
@@ -460,106 +560,6 @@
       "url": "https://myverypeace.netlify.app",
       "repo": null,
       "createdAt": "2019-08-01T01:30:21.252Z"
-    },
-    {
-      "provider": "Vercel",
-      "name": "ergo-uguz-redesign",
-      "title": "ergo-uguz-redesign",
-      "category": "WEB PROJESİ",
-      "description": "Canlı dağıtım.",
-      "url": "https://ergo-uguz-redesign.vercel.app",
-      "repo": "https://github.com/kayacuneyd/ergodeneme",
-      "createdAt": 1793881855282
-    },
-    {
-      "provider": "Vercel",
-      "name": "mapofus",
-      "title": "mapofus",
-      "category": "WEB PROJESİ",
-      "description": "Canlı dağıtım.",
-      "url": "https://mapofus.vercel.app",
-      "repo": "https://github.com/kayacuneyd/mapofus",
-      "createdAt": 1764721715408
-    },
-    {
-      "provider": "Vercel",
-      "name": "chefzelalonurcan",
-      "title": "Chef Zelal Onurcan",
-      "category": "PORTFOLYO",
-      "description": "Şef ve mutfak dünyasına özel kişisel site.",
-      "url": "https://chefzelalonurcan.vercel.app",
-      "repo": "https://github.com/kayacuneyd/chef-zelal-onurcan",
-      "createdAt": 1764080453608
-    },
-    {
-      "provider": "Vercel",
-      "name": "ck-web-ranking",
-      "title": "ck-web-ranking",
-      "category": "WEB PROJESİ",
-      "description": "Canlı dağıtım.",
-      "url": "https://ck-web-ranking.vercel.app",
-      "repo": "https://github.com/kayacuneyd/web-ranking",
-      "createdAt": 1716643943249
-    },
-    {
-      "provider": "Vercel",
-      "name": "kaya-mailto-link-generator",
-      "title": "Mailto Generator",
-      "category": "ARAÇ",
-      "description": "Özelleştirilebilir e-posta bağlantıları oluştur.",
-      "url": "https://kaya-mailto-link-generator.vercel.app",
-      "repo": "https://github.com/kayacuneyd/kaya-mailto-link-generator",
-      "createdAt": 1715945761433
-    },
-    {
-      "provider": "Vercel",
-      "name": "react-company-landingpage",
-      "title": "react-company-landingpage",
-      "category": "WEB PROJESİ",
-      "description": "Canlı dağıtım.",
-      "url": "https://react-company-landingpage.vercel.app",
-      "repo": "https://github.com/kayacuneyd/react-portfolio-3",
-      "createdAt": 1679254786295
-    },
-    {
-      "provider": "Vercel",
-      "name": "react-visumreq",
-      "title": "React VisumReq",
-      "category": "WEB APP",
-      "description": "Vize gereksinimlerini keşfetmeye yardımcı uygulama.",
-      "url": "https://react-visumreq.vercel.app",
-      "repo": "https://github.com/kayacuneyd/react-visumreq",
-      "createdAt": 1678028765588
-    },
-    {
-      "provider": "Vercel",
-      "name": "evisum",
-      "title": "eVisum",
-      "category": "WEB APP",
-      "description": "Vize süreçleri için dijital çözüm.",
-      "url": "https://evisum.vercel.app",
-      "repo": "https://github.com/kayacuneyd/evisum",
-      "createdAt": 1677364178647
-    },
-    {
-      "provider": "Vercel",
-      "name": "kateknoloji",
-      "title": "KA Teknoloji",
-      "category": "KURUMSAL",
-      "description": "Teknoloji şirketi için kurumsal web sitesi.",
-      "url": "https://kateknoloji.vercel.app",
-      "repo": "https://github.com/kayacuneyd/KAteknoloji-website",
-      "createdAt": 1675637034662
-    },
-    {
-      "provider": "Vercel",
-      "name": "react-portfolio-try",
-      "title": "react-portfolio-try",
-      "category": "WEB PROJESİ",
-      "description": "Canlı dağıtım.",
-      "url": "https://react-portfolio-try.vercel.app",
-      "repo": "https://github.com/kayacuneyd/react-portfolio-try",
-      "createdAt": 1674406731022
     }
   ],
   "repos": [

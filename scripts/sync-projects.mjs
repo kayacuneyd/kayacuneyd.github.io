@@ -156,6 +156,15 @@ async function fetchGithubRepos() {
     .sort((a, b) => String(b.pushedAt).localeCompare(String(a.pushedAt)));
 }
 
+function normalizeDate(value) {
+  if (!value) return null;
+  const asNumber = Number(value);
+  const date = Number.isFinite(asNumber) && String(value).trim() !== ""
+    ? new Date(asNumber)
+    : new Date(value);
+  return Number.isNaN(date.getTime()) ? null : date.toISOString();
+}
+
 function keepPrevious(provider) {
   if (!previous) return [];
   const kept = (previous.projects ?? []).filter(
@@ -197,6 +206,7 @@ try {
 const seenUrls = new Set();
 const projects = [...vercelProjects, ...netlifySites]
   .filter((p) => p.url)
+  .map((p) => ({ ...p, createdAt: normalizeDate(p.createdAt) }))
   .sort((a, b) => String(b.createdAt).localeCompare(String(a.createdAt)))
   .filter((p) => {
     const key = String(p.url).replace(/^https?:\/\//, "").replace(/\/$/, "").toLowerCase();
