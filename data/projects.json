@@ -31,9 +31,9 @@
       "name": "bugun-ne-giyeyim",
       "title": "Bugün Ne Giyeyim?",
       "category": "VUE",
-      "provider": "GELİŞTİRME",
-      "description": "Hava durumuna göre kıyafet önerisi sunan Vue uygulaması. Hata durumları, erişilebilirlik ve test kapsamı geliştirme planımda.",
-      "url": null,
+      "provider": "CANLI DEMO",
+      "description": "Hava durumuna göre kıyafet önerisi sunan Vue uygulaması. Open-Meteo ile anahtarsız şehir araması, hata durumları ve otomatik testler içerir.",
+      "url": "https://kayacuneyd.github.io/bugun-ne-giyeyim/",
       "repo": "https://github.com/kayacuneyd/bugun-ne-giyeyim"
     }
   ]
