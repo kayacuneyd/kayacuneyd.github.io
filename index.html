@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101510">
-  <meta name="description" content="Kayacüneyt'in yayındaki web projeleri ve açık kaynak çalışmaları.">
-  <title>Kayacüneyt — Dijital işler</title>
+  <meta name="description" content="Kayacüneyt’in seçilmiş yazılım projeleri, teknik kararları ve çalışan demoları.">
+  <title>Cüneyt Kaya — Yazılım projeleri</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -18,20 +18,19 @@
 <body>
   <header class="wrap topbar">
     <a class="brand" href="#top">K<span>.</span></a>
-    <nav class="nav" aria-label="Ana navigasyon"><a href="#projeler">Projeler</a><a href="#acik-kaynak">Açık kaynak</a><a href="https://github.com/kayacuneyd">GitHub ↗</a></nav>
+    <nav class="nav" aria-label="Ana navigasyon"><a href="#projeler">Projeler</a><a href="https://github.com/kayacuneyd">GitHub ↗</a></nav>
   </header>
   <main id="top" class="wrap">
     <section class="hero">
-      <div><div class="eyebrow">Bağımsız geliştirici · Dijital işler</div><h1>Fikirleri,<br>işe dönüştürüyorum<span style="color:var(--lime)">.</span></h1><p>Web'de yayında olan projelerim ve açık kaynak çalışmalarım. Tasarım, kod ve gerçek dünyada çalışan dijital ürünler.</p></div>
-      <aside class="hero-aside"><strong><i class="dot"></i>Canlı projeler</strong>Vercel ve Netlify üzerinde yayında<br><br><span class="mono">PORTFOLIO / 2026</span></aside>
+      <div><div class="eyebrow">Yazılım geliştirici · Seçilmiş çalışmalar</div><h1>Problemleri,<br>kodla çözüyorum<span style="color:var(--lime)">.</span></h1><p>Öğrenirken geliştirdiğim ürünlerden seçilmiş örnekler: bir CSS kütüphanesi, bir CMS, bir özgeçmiş aracı ve bir Vue uygulaması. Kod, teknik kararlar ve mevcut demolar aşağıda.</p></div>
+      <aside class="hero-aside"><strong><i class="dot"></i>Seçilmiş projeler</strong>Kod ve mevcut demolar bir arada<br><br><span class="mono">PORTFOLIO / 2026</span></aside>
     </section>
     <section id="projeler">
-      <div class="section-head"><div><div class="eyebrow">Seçilmiş işler</div><h2>Yayındaki projeler</h2></div><div class="count" id="live-count">— / LIVE</div></div>
+      <div class="section-head"><div><div class="eyebrow">Seçilmiş işler</div><h2>Kodunu anlatabildiğim projeler</h2></div><div class="count" id="live-count">— / PROJE</div></div>
       <div class="grid" id="project-grid"></div>
-      <noscript><p class="note">Canlı proje listesini görmek için JavaScript'i etkinleştirin.</p></noscript>
+      <noscript><p class="note">Proje listesini görmek için JavaScript'i etkinleştirin.</p></noscript>
     </section>
-    <section id="acik-kaynak" class="opensource"><div class="section-head"><div><div class="eyebrow">Paylaşılan araçlar</div><h2>Açık kaynak</h2></div><div class="count">BUILD IN PUBLIC</div></div>
-    </section>
+
   </main>
   <footer class="wrap"><span>© 2026 Kayacüneyt · Tasarım ve kodla.</span><a class="social" href="https://github.com/kayacuneyd" target="_blank" rel="noopener noreferrer">GitHub profilim ↗</a></footer>
   <script>
@@ -74,8 +73,8 @@
 
         var links = document.createElement("div");
         links.className = "card-links";
-        links.appendChild(arrowLink("Projeyi ziyaret", p.url));
-        if (p.repo) links.appendChild(arrowLink("Kaynak", p.repo));
+        if (p.url) links.appendChild(arrowLink("Canlı demo", p.url));
+        if (p.repo) links.appendChild(arrowLink("Kodu incele", p.repo));
 
         card.appendChild(top);
         card.appendChild(title);
@@ -84,25 +83,6 @@
         return card;
       }
 
-      function repoRow(r) {
-        var a = document.createElement("a");
-        a.className = "repo-row";
-        a.href = r.url;
-        a.target = "_blank";
-        a.rel = "noopener noreferrer";
-        var body = document.createElement("div");
-        var name = document.createElement("strong");
-        name.textContent = r.name;
-        var desc = document.createElement("small");
-        desc.textContent = r.description || "";
-        body.appendChild(name);
-        body.appendChild(desc);
-        var span = document.createElement("span");
-        span.textContent = "GitHub ↗";
-        a.appendChild(body);
-        a.appendChild(span);
-        return a;
-      }
 
       function showMessage(message) {
         var grid = document.getElementById("project-grid");
@@ -120,20 +100,16 @@
         })
         .then(function (data) {
           var grid = document.getElementById("project-grid");
-          var oss = document.getElementById("acik-kaynak");
           var count = document.getElementById("live-count");
 
           (data.projects || []).forEach(function (p, i) {
             grid.appendChild(projectCard(p, i));
           });
-          (data.repos || []).forEach(function (r) {
-            oss.appendChild(repoRow(r));
-          });
           if (count) {
-            count.textContent = String((data.projects || []).length).padStart(2, "0") + " / LIVE";
+            count.textContent = String((data.projects || []).length).padStart(2, "0") + " / PROJE";
           }
           if (!(data.projects || []).length) {
-            showMessage("Şu anda listelenecek canlı proje verisi yok.");
+            showMessage("Şu anda listelenecek proje verisi yok.");
           }
         })
         .catch(function () {
