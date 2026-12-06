@@ -1,0 +1,87 @@
+{
+  "generatedAt": "2026-12-06T17:10:17.724Z",
+  "projects": [
+    {
+      "provider": "Vercel",
+      "name": "evisum",
+      "title": "eVisum",
+      "category": "WEB APP",
+      "description": "Vize süreçleri için dijital çözüm.",
+      "url": "https://evisum.vercel.app",
+      "repo": "https://github.com/kayacuneyd/evisum",
+      "createdAt": null
+    },
+    {
+      "provider": "Vercel",
+      "name": "kateknoloji",
+      "title": "KA Teknoloji",
+      "category": "KURUMSAL",
+      "description": "Teknoloji şirketi için kurumsal web sitesi.",
+      "url": "https://kateknoloji.vercel.app",
+      "repo": "https://github.com/kayacuneyd/KAteknoloji-website",
+      "createdAt": null
+    },
+    {
+      "provider": "Vercel",
+      "name": "kaya-mailto-link-generator",
+      "title": "Mailto Generator",
+      "category": "ARAÇ",
+      "description": "Özelleştirilebilir e-posta bağlantıları oluştur.",
+      "url": "https://kaya-mailto-link-generator.vercel.app",
+      "repo": "https://github.com/kayacuneyd/kaya-mailto-link-generator",
+      "createdAt": null
+    },
+    {
+      "provider": "Vercel",
+      "name": "react-visumreq",
+      "title": "React VisumReq",
+      "category": "WEB APP",
+      "description": "Vize gereksinimlerini keşfetmeye yardımcı uygulama.",
+      "url": "https://react-visumreq.vercel.app",
+      "repo": "https://github.com/kayacuneyd/react-visumreq",
+      "createdAt": null
+    },
+    {
+      "provider": "Vercel",
+      "name": "kissler",
+      "title": "Kissler",
+      "category": "KURUMSAL",
+      "description": "Marka için modern web deneyimi.",
+      "url": "https://kissler.vercel.app",
+      "repo": "https://github.com/kayacuneyd/kissler",
+      "createdAt": null
+    },
+    {
+      "provider": "Vercel",
+      "name": "chefzelalonurcan",
+      "title": "Chef Zelal Onurcan",
+      "category": "PORTFOLYO",
+      "description": "Şef ve mutfak dünyasına özel kişisel site.",
+      "url": "https://chefzelalonurcan.vercel.app",
+      "repo": "https://github.com/kayacuneyd/chef-zelal-onurcan",
+      "createdAt": null
+    }
+  ],
+  "repos": [
+    {
+      "name": "dizgephp",
+      "description": "Build-free PHP full-stack framework for shared hosting.",
+      "url": "https://github.com/kayacuneyd/dizgephp"
+    },
+    {
+      "name": "devinimjs",
+      "description": "Build-free, Proxy-reactive Vanilla JS component library for PHP and shared-hosting projects. The JS companion of CKCSS.",
+      "url": "https://github.com/kayacuneyd/devinimjs"
+    },
+    {
+      "name": "ckcss",
+      "description": "CSS-first, build-free and accessible UI foundation for static sites.",
+      "url": "https://github.com/kayacuneyd/ckcss"
+    },
+    {
+      "name": "ck-shared-app-core",
+      "description": "Description for the Structure of CK Shared App Core",
+      "url": "https://github.com/kayacuneyd/ck-shared-app-core"
+    }
+  ]
+}

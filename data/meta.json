@@ -1,0 +1,32 @@
+{
+  "evisum": {
+    "title": "eVisum",
+    "category": "WEB APP",
+    "description": "Vize süreçleri için dijital çözüm."
+  },
+  "kateknoloji": {
+    "title": "KA Teknoloji",
+    "category": "KURUMSAL",
+    "description": "Teknoloji şirketi için kurumsal web sitesi."
+  },
+  "kaya-mailto-link-generator": {
+    "title": "Mailto Generator",
+    "category": "ARAÇ",
+    "description": "Özelleştirilebilir e-posta bağlantıları oluştur."
+  },
+  "react-visumreq": {
+    "title": "React VisumReq",
+    "category": "WEB APP",
+    "description": "Vize gereksinimlerini keşfetmeye yardımcı uygulama."
+  },
+  "kissler": {
+    "title": "Kissler",
+    "category": "KURUMSAL",
+    "description": "Marka için modern web deneyimi."
+  },
+  "chefzelalonurcan": {
+    "title": "Chef Zelal Onurcan",
+    "category": "PORTFOLYO",
+    "description": "Şef ve mutfak dünyasına özel kişisel site."
+  }
+}
