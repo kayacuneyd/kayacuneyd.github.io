@@ -18,7 +18,7 @@
 <body>
   <header class="wrap topbar">
     <a class="brand" href="#top">K<span>.</span></a>
-    <nav class="nav" aria-label="Ana navigasyon"><a href="#projeler">Projeler</a><a href="https://github.com/kayacuneyd">GitHub ↗</a></nav>
+    <nav class="nav" aria-label="Ana navigasyon"><a href="#projeler">Odak projeler</a><a href="#canli-isler">Canlı işler</a><a href="https://github.com/kayacuneyd">GitHub ↗</a></nav>
   </header>
   <main id="top" class="wrap">
     <section class="hero">
@@ -30,7 +30,10 @@
       <div class="grid" id="project-grid"></div>
       <noscript><p class="note">Proje listesini görmek için JavaScript'i etkinleştirin.</p></noscript>
     </section>
-
+    <section id="canli-isler" class="opensource">
+      <div class="section-head"><div><div class="eyebrow">Ürünler ve gerçek işler</div><h2>Diğer canlı çalışmalar</h2></div><div class="count" id="secondary-count">— / CANLI</div></div>
+      <div class="grid" id="secondary-grid"></div>
+    </section>
   </main>
   <footer class="wrap"><span>© 2026 Kayacüneyt · Tasarım ve kodla.</span><a class="social" href="https://github.com/kayacuneyd" target="_blank" rel="noopener noreferrer">GitHub profilim ↗</a></footer>
   <script>
@@ -102,12 +105,14 @@
           var grid = document.getElementById("project-grid");
           var count = document.getElementById("live-count");
 
-          (data.projects || []).forEach(function (p, i) {
-            grid.appendChild(projectCard(p, i));
-          });
-          if (count) {
-            count.textContent = String((data.projects || []).length).padStart(2, "0") + " / PROJE";
-          }
+          var secondary = document.getElementById("secondary-grid");
+          var featured = (data.projects || []).filter(function (p) { return p.group === "featured"; });
+          var live = (data.projects || []).filter(function (p) { return p.group === "live"; });
+          featured.forEach(function (p, i) { grid.appendChild(projectCard(p, i)); });
+          live.forEach(function (p, i) { secondary.appendChild(projectCard(p, i)); });
+          if (count) count.textContent = String(featured.length).padStart(2, "0") + " / PROJE";
+          var secondaryCount = document.getElementById("secondary-count");
+          if (secondaryCount) secondaryCount.textContent = String(live.length).padStart(2, "0") + " / CANLI";
           if (!(data.projects || []).length) {
             showMessage("Şu anda listelenecek proje verisi yok.");
           }

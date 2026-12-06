@@ -7,16 +7,18 @@
       "provider": "AÇIK KAYNAK",
       "description": "Build gerektirmeyen CSS temeli. Dağıtım paketi, kullanım dokümanları ve otomatik tarayıcı kontrolleriyle geliştiriyorum.",
       "url": null,
-      "repo": "https://github.com/kayacuneyd/ckcss"
+      "repo": "https://github.com/kayacuneyd/ckcss",
+      "group": "featured"
     },
     {
       "name": "kayacms",
       "title": "KayaCMS",
       "category": "PHP / CMS",
       "provider": "GELİŞTİRME",
-      "description": "CodeIgniter 4 ile modüler CMS çalışması: içerik, yetki ve yönetim alanı. CI sorunlarını giderme çalışması sıradaki adım.",
+      "description": "CodeIgniter 4 ile modüler CMS: içerik, yetki ve yönetim alanı. 146 test ve PHP 8.2–8.4 için başarılı CI.",
       "url": null,
-      "repo": "https://github.com/kayacuneyd/kayacms"
+      "repo": "https://github.com/kayacuneyd/kayacms",
+      "group": "featured"
     },
     {
       "name": "resume-builder",
@@ -25,7 +27,8 @@
       "provider": "CANLI DEMO",
       "description": "Web Components ile özgeçmiş oluşturma ve önizleme. Doğrulama, kayıt ve PDF akışları için otomatik testleri artıracağım.",
       "url": "https://resume.kayacuneyt.com",
-      "repo": "https://github.com/kayacuneyd/resume-builder"
+      "repo": "https://github.com/kayacuneyd/resume-builder",
+      "group": "featured"
     },
     {
       "name": "bugun-ne-giyeyim",
@@ -34,7 +37,8 @@
       "provider": "CANLI DEMO",
       "description": "Hava durumuna göre kıyafet önerisi sunan Vue uygulaması. Open-Meteo ile anahtarsız şehir araması, hata durumları ve otomatik testler içerir.",
       "url": "https://kayacuneyd.github.io/bugun-ne-giyeyim/",
-      "repo": "https://github.com/kayacuneyd/bugun-ne-giyeyim"
+      "repo": "https://github.com/kayacuneyd/bugun-ne-giyeyim",
+      "group": "featured"
     },
     {
       "name": "kunstrasenfussball",
@@ -43,7 +47,58 @@
       "provider": "CANLI DEMO",
       "description": "Halı saha oyuncularını iki dengeli takıma ayıran araç. Güvenli metin gösterimi, otomatik testler ve Netlify dağıtımı içerir.",
       "url": "https://kunstrasenfussball.netlify.app/",
-      "repo": "https://github.com/kayacuneyd/kunstrasenfussball"
+      "repo": "https://github.com/kayacuneyd/kunstrasenfussball",
+      "group": "featured"
+    },
+    {
+      "name": "bunlar.online",
+      "title": "bunlar.online",
+      "category": "PHP / WEB APP",
+      "provider": "CANLI ÜRÜN",
+      "description": "Bağlantıları tek profil sayfasında toplama ve tema seçimi sunan web uygulaması.",
+      "url": "https://bunlar.online/",
+      "repo": "https://github.com/kayacuneyd/bunlar.online",
+      "group": "live"
+    },
+    {
+      "name": "kayacuneyt.com",
+      "title": "Kayacuneyt.com",
+      "category": "KİŞİSEL SİTE",
+      "provider": "CANLI SİTE",
+      "description": "Yazılar, projeler, notlar ve sesli denemeler için kişisel arşiv.",
+      "url": "https://kayacuneyt.com/",
+      "repo": "https://github.com/kayacuneyd/kayacuneyt.com",
+      "group": "live"
+    },
+    {
+      "name": "reactmailto",
+      "title": "quiCKmailnk",
+      "category": "VANILLA JS / ARAÇ",
+      "provider": "CANLI ARAÇ",
+      "description": "Önceden doldurulmuş alıcı, konu ve içerik alanlarıyla mailto bağlantıları oluşturur. Kaynak repo arşivden geri yüklendi.",
+      "url": "https://quickmail.kayacuneyt.com/",
+      "repo": "https://github.com/kayacuneyd/reactmailto",
+      "group": "live"
+    },
+    {
+      "name": "bonusnakliyat",
+      "title": "Bonus Nakliyat",
+      "category": "KURUMSAL SİTE",
+      "provider": "CANLI SİTE",
+      "description": "Nakliyat hizmetini tanıtan responsive kurumsal site.",
+      "url": "https://bonusnakliyat.netlify.app/",
+      "repo": "https://github.com/kayacuneyd/bonusnakliyat",
+      "group": "live"
+    },
+    {
+      "name": "nextjs-xpatly",
+      "title": "Xpatly",
+      "category": "NEXT.JS / WEB APP",
+      "provider": "CANLI ÜRÜN",
+      "description": "Emlak deneyimi için geliştirilen web uygulaması. Kaynak kodu şu an private.",
+      "url": "https://nextjs-xpatly.vercel.app/en",
+      "repo": null,
+      "group": "live"
     }
   ]
 }
