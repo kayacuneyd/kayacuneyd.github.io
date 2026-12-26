@@ -1,6 +1,16 @@
 {
   "projects": [
     {
+      "name": "vereinskit",
+      "title": "VereinsKit Starter",
+      "category": "ASTRO 5 / TINACMS",
+      "provider": "AÇIK KAYNAK",
+      "description": "Dernek ve spor kulüpleri (e.V.) için çok dilli (DE/TR), Tailwind CSS v4, TinaCMS şeması, light/dark tema ve otomatik testli açık kaynak Astro şablonu.",
+      "url": null,
+      "repo": "https://github.com/kayacuneyd/vereinskit",
+      "group": "featured"
+    },
+    {
       "name": "ckcss",
       "title": "CKCSS",
       "category": "CSS KÜTÜPHANESİ",
@@ -15,7 +25,7 @@
       "title": "KayaCMS",
       "category": "PHP / CODEIGNITER 4",
       "provider": "AÇIK KAYNAK",
-      "description": "CodeIgniter 4 ile modüler CMS mimarisi: içerik, yetki ve yönetim paneli. 146 otomatik test ve PHP 8.2–8.4 CI hattı.",
+      "description": "CodeIgniter 4 ile modüler CMS mimarisi: içerik, yetki ve yönetim paneli. 146 otomatik test ve PHP 8.2 / 8.4 CI hattı.",
       "url": null,
       "repo": "https://github.com/kayacuneyd/kayacms",
       "group": "featured"
@@ -58,14 +68,14 @@
       "description": "Bağlantıları tek profil sayfasında toplayan, tema seçimi ve kısa bağlantı desteği sunan web uygulaması.",
       "url": "https://bunlar.online/",
       "repo": "https://github.com/kayacuneyd/bunlar.online",
-      "group": "featured"
+      "group": "live"
     },
     {
       "name": "tsv-werdohl-demo",
       "title": "TSV Werdohl 1989 e.V.",
       "category": "ASTRO 6 / TINACMS",
       "provider": "CANLI DEMO",
-      "description": "Astro 6, TinaCMS ve Tailwind v4 ile spor kulübü için geliştirilen yüksek performanslı dernek web sitesi.",
+      "description": "Astro, TinaCMS ve Tailwind v4 ile spor kulübü için geliştirilen yüksek performanslı dernek web sitesi.",
       "url": "https://tsv-werdohl-demo.vercel.app",
       "repo": null,
       "group": "live"
@@ -109,46 +119,6 @@
       "url": "https://kayacuneyt.com/",
       "repo": null,
       "group": "live"
-    },
-    {
-      "name": "quickmail",
-      "title": "quiCKmailnk",
-      "category": "VANILLA JS / ARAÇ",
-      "provider": "CANLI ARAÇ",
-      "description": "Önceden doldurulmuş alıcı, konu ve içerik alanlarıyla tek tıkla paylaşılabilir mailto bağlantıları üretir.",
-      "url": "https://quickmail.kayacuneyt.com/",
-      "repo": null,
-      "group": "live"
-    }
-  ],
-  "roadmap": [
-    {
-      "name": "vereinskit",
-      "title": "VereinsKit Starter",
-      "category": "ASTRO 6 / TINACMS",
-      "status": "PLANLANDI",
-      "description": "Dernek ve spor kulüpleri için açık kaynak, çok dilli (DE/TR) Astro + TinaCMS şablonu ve etkinlik takvimi bileşenleri."
-    },
-    {
-      "name": "ckcss-playground",
-      "title": "CKCSS Tokens Playground",
-      "category": "CSS / DESIGN SYSTEM",
-      "status": "PLANLANDI",
-      "description": "CKCSS için canlı tema editörü, WCAG kontrast kontrolü ve tek tıkla CSS değişkeni kopyalama arayüzü."
-    },
-    {
-      "name": "statuskaya",
-      "title": "StatusKaya Monitor",
-      "category": "NODE / GITHUB ACTIONS",
-      "status": "PLANLANDI",
-      "description": "Canlı projelerin HTTP durumunu, yanıt süresini ve SSL sertifika bitiş tarihini izleyen hafif durum panosu."
-    },
-    {
-      "name": "de-termin-asistan",
-      "title": "DE-TR Evrak & Termin Asistanı",
-      "category": "VUE 3 / PWA",
-      "status": "PLANLANDI",
-      "description": "Almanya'daki resmi işlemler için yerel çalışan (offline-first) evrak kontrol listesi ve Almanca dilekçe şablon üretici."
     }
   ]
 }

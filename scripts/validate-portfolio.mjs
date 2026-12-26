@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 
 const data = JSON.parse(readFileSync(new URL('../data/projects.json', import.meta.url), 'utf8'));
 const expected = new Set([
+  'vereinskit',
   'ckcss',
   'kayacms',
   'resume-builder',
@@ -14,7 +15,6 @@ const expected = new Set([
   'bonusnakliyat',
   'nextjs-xpatly',
   'kayacuneyt.com',
-  'quickmail',
 ]);
 
 assert.equal(data.projects.length, expected.size, 'Exactly twelve selected projects should appear');
@@ -39,11 +39,9 @@ assert.equal(data.projects.filter((p) => p.group === 'live').length, 6);
 assert.ok(data.projects.filter((p) => p.group === 'featured').every((p) => p.repo));
 assert.ok(data.projects.filter((p) => p.group === 'live').every((p) => p.url));
 
-assert.ok(Array.isArray(data.roadmap) && data.roadmap.length >= 3, 'Roadmap ideas should be present');
-for (const idea of data.roadmap) {
-  assert.ok(idea.name && idea.title && idea.category && idea.status && idea.description);
-}
-
+const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+assert.ok(!html.includes('\u2014'), 'index.html must not contain em-dash characters');
+assert.ok(!html.includes('\u2197'), 'index.html must not contain Unicode arrow characters');
 assert.ok(existsSync(new URL('../assets/profile.jpg', import.meta.url)), 'Profile photo assets/profile.jpg must exist');
 
-console.log(`Portfolio data validated: 6 featured, 6 live projects, ${data.roadmap.length} roadmap ideas.`);
+console.log('Portfolio data validated: 6 featured, 6 live projects, clean typography and Lucide icons.');
