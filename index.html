@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f2e8" id="meta-theme-color">
-  <meta name="description" content="Cüneyt Kaya, Full-Stack Web Geliştirici. Açık kaynak projeler, canlı web uygulamaları ve yazılım mühendisliği portfolyosu.">
+  <meta name="description" id="meta-description" content="Cüneyt Kaya, Full-Stack Web Geliştirici. Açık kaynak projeler, canlı web uygulamaları ve yazılım mühendisliği portfolyosu.">
   <title>Cüneyt Kaya | Açık kaynak, web uygulamaları, prototipler</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -155,6 +155,15 @@
     }
     .icon-sm { width: 14px; height: 14px; }
     .icon-md { width: 18px; height: 18px; }
+    .flag-icon {
+      width: 18px;
+      height: 12px;
+      border-radius: 2px;
+      overflow: hidden;
+      display: block;
+      box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.14);
+      flex-shrink: 0;
+    }
 
     .container {
       width: min(100% - (var(--gutter) * 2), var(--container-wide));
@@ -189,7 +198,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 20px;
+      gap: 16px;
     }
     .brand {
       display: flex;
@@ -214,17 +223,59 @@
     .header-right {
       display: flex;
       align-items: center;
-      gap: 20px;
+      gap: 16px;
+      flex-wrap: wrap;
     }
     .nav {
       display: flex;
       align-items: center;
-      gap: 20px;
+      gap: 18px;
       font-size: 0.875rem;
       font-weight: 500;
     }
     .nav a { color: var(--text-muted); }
     .nav a:hover { color: var(--link-hover); }
+
+    .header-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* Language switcher with country flags */
+    .lang-switcher {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border-strong);
+      background: var(--bg-surface);
+      gap: 2px;
+    }
+    .lang-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 500;
+      padding: 5px 10px;
+      border-radius: var(--radius-full);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      transition: background 150ms var(--ease-standard), color 150ms var(--ease-standard);
+    }
+    .lang-btn:hover {
+      color: var(--brand-strong);
+    }
+    .lang-btn[aria-pressed="true"] {
+      background: var(--brand-soft);
+      color: var(--brand-strong);
+      font-weight: 600;
+    }
 
     .theme-toggle {
       appearance: none;
@@ -621,21 +672,44 @@
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="Cüneyt Kaya developer portfolyosu">
         <span class="brand-mark">Cüneyt Kaya</span>
-        <span class="brand-sub">açık kaynak · web uygulamaları · yazılım mühendisliği</span>
+        <span class="brand-sub" data-i18n="brandSub">açık kaynak · web uygulamaları · yazılım mühendisliği</span>
       </a>
       <div class="header-right">
         <nav class="nav" aria-label="Ana menü">
-          <a href="#projeler">Öne çıkanlar</a>
-          <a href="#canli-isler">Canlı işler</a>
+          <a href="#projeler" data-i18n="navFeatured">Öne çıkanlar</a>
+          <a href="#canli-isler" data-i18n="navLive">Canlı işler</a>
           <a class="inline-link" href="https://kayacuneyt.com" target="_blank" rel="noopener noreferrer">
             <span>kayacuneyt.com</span>
             <svg class="icon icon-sm" aria-hidden="true"><use href="#lucide-arrow-up-right"></use></svg>
           </a>
         </nav>
-        <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Temayı değiştir" aria-pressed="false" title="Açık / koyu tema">
-          <span class="theme-toggle-icon--moon"><svg class="icon icon-md" aria-hidden="true"><use href="#lucide-moon"></use></svg></span>
-          <span class="theme-toggle-icon--sun"><svg class="icon icon-md" aria-hidden="true"><use href="#lucide-sun"></use></svg></span>
-        </button>
+
+        <div class="header-controls">
+          <div class="lang-switcher" role="group" aria-label="Dil seçimi / Sprachauswahl">
+            <button type="button" class="lang-btn" data-lang-btn="tr" aria-pressed="true" aria-label="Türkçe">
+              <svg class="flag-icon" viewBox="0 0 30 20" aria-hidden="true">
+                <rect width="30" height="20" fill="#E30A17"/>
+                <circle cx="11.5" cy="10" r="5" fill="#FFFFFF"/>
+                <circle cx="12.8" cy="10" r="4" fill="#E30A17"/>
+                <polygon points="16.5,10 19.6,11.1 17.7,8.4 17.7,11.6 19.6,8.9" fill="#FFFFFF"/>
+              </svg>
+              <span>TR</span>
+            </button>
+            <button type="button" class="lang-btn" data-lang-btn="de" aria-pressed="false" aria-label="Deutsch">
+              <svg class="flag-icon" viewBox="0 0 30 20" aria-hidden="true">
+                <rect width="30" height="6.67" y="0" fill="#111111"/>
+                <rect width="30" height="6.67" y="6.67" fill="#DD0000"/>
+                <rect width="30" height="6.67" y="13.33" fill="#FFCE00"/>
+              </svg>
+              <span>DE</span>
+            </button>
+          </div>
+
+          <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Temayı değiştir" aria-pressed="false" title="Açık / koyu tema">
+            <span class="theme-toggle-icon--moon"><svg class="icon icon-md" aria-hidden="true"><use href="#lucide-moon"></use></svg></span>
+            <span class="theme-toggle-icon--sun"><svg class="icon icon-md" aria-hidden="true"><use href="#lucide-sun"></use></svg></span>
+          </button>
+        </div>
       </div>
     </div>
   </header>
@@ -649,16 +723,16 @@
       </div>
       <div>
         <p class="rail-name">Cüneyt Kaya</p>
-        <p class="rail-role">Full-Stack Web Geliştirici · Açık kaynak ve AI destekli ürünler</p>
+        <p class="rail-role" data-i18n="railRole">Full-Stack Web Geliştirici · Açık kaynak ve AI destekli ürünler</p>
       </div>
       <dl class="rail-facts">
         <div class="rail-fact">
-          <dt><svg class="icon icon-sm" aria-hidden="true"><use href="#lucide-map-pin"></use></svg> Konum</dt>
-          <dd>Kornwestheim · 48° 51' 54" K, 9° 11' 9" D</dd>
+          <dt><svg class="icon icon-sm" aria-hidden="true"><use href="#lucide-map-pin"></use></svg> <span data-i18n="labelLocation">Konum</span></dt>
+          <dd data-i18n="valueLocation">Kornwestheim · 48° 51' 54" K, 9° 11' 9" D</dd>
         </div>
         <div class="rail-fact">
-          <dt><svg class="icon icon-sm" aria-hidden="true"><use href="#lucide-layers"></use></svg> Odak</dt>
-          <dd>Web siteleri, içerik sistemleri, açık kaynak araçlar ve hızlı prototipler</dd>
+          <dt><svg class="icon icon-sm" aria-hidden="true"><use href="#lucide-layers"></use></svg> <span data-i18n="labelFocus">Odak</span></dt>
+          <dd data-i18n="valueFocus">Web siteleri, içerik sistemleri, açık kaynak araçlar ve hızlı prototipler</dd>
         </div>
         <div class="rail-fact">
           <dt><svg class="icon icon-sm" aria-hidden="true"><use href="#lucide-terminal"></use></svg> GitHub</dt>
@@ -667,7 +741,7 @@
       </dl>
       <div class="rail-links">
         <a href="https://github.com/kayacuneyd" target="_blank" rel="noopener noreferrer">
-          <span class="rail-link-label"><svg class="icon" aria-hidden="true"><use href="#lucide-github"></use></svg> GitHub Profilim</span>
+          <span class="rail-link-label"><svg class="icon" aria-hidden="true"><use href="#lucide-github"></use></svg> <span data-i18n="railGithub">GitHub Profilim</span></span>
           <svg class="icon icon-sm" aria-hidden="true"><use href="#lucide-arrow-up-right"></use></svg>
         </a>
         <a href="https://kayacuneyt.com" target="_blank" rel="noopener noreferrer">
@@ -683,9 +757,9 @@
 
     <div class="content">
       <section class="intro">
-        <div class="eyebrow">Developer Yüzüm · Portfolio / 2026</div>
-        <h1 class="display">Problemleri sade mimari ve çalışan kodla çözüyorum.</h1>
-        <p class="lead">CSS tasarım sistemleri, modüler PHP/CodeIgniter 4 uygulamaları, Vue 3 ve Astro + TinaCMS ile bakımı kolay, hızlı ve erişilebilir dijital ürünler geliştiriyorum. Aşağıda kodunu doğrudan inceleyebileceğin açık kaynak işler ve yayındaki ürünler yer alıyor.</p>
+        <div class="eyebrow" data-i18n="heroEyebrow">Developer Yüzüm · Portfolio / 2026</div>
+        <h1 class="display" data-i18n="heroTitle">Problemleri sade mimari ve çalışan kodla çözüyorum.</h1>
+        <p class="lead" data-i18n="heroLead">CSS tasarım sistemleri, modüler PHP/CodeIgniter 4 uygulamaları, Vue 3 ve Astro + TinaCMS ile bakımı kolay, hızlı ve erişilebilir dijital ürünler geliştiriyorum. Aşağıda kodunu doğrudan inceleyebileceğin açık kaynak işler ve yayındaki ürünler yer alıyor.</p>
         <div class="stack" aria-label="Temel teknolojiler">
           <span class="pill">TypeScript / JS</span>
           <span class="pill">Vue 3</span>
@@ -698,8 +772,8 @@
       <section id="projeler">
         <div class="section-head">
           <div>
-            <div class="eyebrow">Açık kaynak &amp; odak işler</div>
-            <h2>Kodunu inceleyebileceğin projeler</h2>
+            <div class="eyebrow" data-i18n="featuredEyebrow">Açık kaynak &amp; odak işler</div>
+            <h2 data-i18n="featuredTitle">Kodunu inceleyebileceğin projeler</h2>
           </div>
           <div class="count" id="live-count">00 / PROJE</div>
         </div>
@@ -710,8 +784,8 @@
       <section id="canli-isler">
         <div class="section-head">
           <div>
-            <div class="eyebrow">Ürünler ve topluluk siteleri</div>
-            <h2>Yayındaki diğer çalışmalar</h2>
+            <div class="eyebrow" data-i18n="liveEyebrow">Ürünler ve topluluk siteleri</div>
+            <h2 data-i18n="liveTitle">Yayındaki diğer çalışmalar</h2>
           </div>
           <div class="count" id="secondary-count">00 / CANLI</div>
         </div>
@@ -722,7 +796,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span class="footer-copy">© 2026 Cüneyt Kaya · Web siteleri, içerik sistemleri, açık kaynak.</span>
+      <span class="footer-copy" data-i18n="footerCopy">© 2026 Cüneyt Kaya · Web siteleri, içerik sistemleri, açık kaynak.</span>
       <div class="footer-links">
         <a href="https://kayacuneyt.com" target="_blank" rel="noopener noreferrer">
           <span>kayacuneyt.com</span>
@@ -746,6 +820,82 @@
 
       var SVG_NS = "http://www.w3.org/2000/svg";
 
+      var I18N = {
+        tr: {
+          pageTitle: "Cüneyt Kaya | Açık kaynak, web uygulamaları, prototipler",
+          pageDesc: "Cüneyt Kaya, Full-Stack Web Geliştirici. Açık kaynak projeler, canlı web uygulamaları ve yazılım mühendisliği portfolyosu.",
+          brandSub: "açık kaynak · web uygulamaları · yazılım mühendisliği",
+          navFeatured: "Öne çıkanlar",
+          navLive: "Canlı işler",
+          railRole: "Full-Stack Web Geliştirici · Açık kaynak ve AI destekli ürünler",
+          labelLocation: "Konum",
+          valueLocation: "Kornwestheim · 48° 51' 54\" K, 9° 11' 9\" D",
+          labelFocus: "Odak",
+          valueFocus: "Web siteleri, içerik sistemleri, açık kaynak araçlar ve hızlı prototipler",
+          railGithub: "GitHub Profilim",
+          heroEyebrow: "Developer Yüzüm · Portfolio / 2026",
+          heroTitle: "Problemleri sade mimari ve çalışan kodla çözüyorum.",
+          heroLead: "CSS tasarım sistemleri, modüler PHP/CodeIgniter 4 uygulamaları, Vue 3 ve Astro + TinaCMS ile bakımı kolay, hızlı ve erişilebilir dijital ürünler geliştiriyorum. Aşağıda kodunu doğrudan inceleyebileceğin açık kaynak işler ve yayındaki ürünler yer alıyor.",
+          featuredEyebrow: "Açık kaynak & odak işler",
+          featuredTitle: "Kodunu inceleyebileceğin projeler",
+          liveEyebrow: "Ürünler ve topluluk siteleri",
+          liveTitle: "Yayındaki diğer çalışmalar",
+          countFeaturedUnit: "PROJE",
+          countLiveUnit: "CANLI",
+          liveDemo: "Canlı demo",
+          viewCode: "Kodu incele",
+          footerCopy: "© 2026 Cüneyt Kaya · Web siteleri, içerik sistemleri, açık kaynak.",
+          themeToLight: "Açık temaya geç",
+          themeToDark: "Koyu temaya geç",
+          emptyMsg: "Şu anda listelenecek proje verisi yok.",
+          errorMsg: "Proje verisi şu anda yüklenemedi; sayfayı yenilemeyi dene."
+        },
+        de: {
+          pageTitle: "Cüneyt Kaya | Open Source, Webanwendungen, Prototypen",
+          pageDesc: "Cüneyt Kaya, Full-Stack-Webentwickler. Open-Source-Projekte, produktive Webanwendungen und Entwickler-Portfolio.",
+          brandSub: "Open Source · Webanwendungen · Softwareentwicklung",
+          navFeatured: "Fokusprojekte",
+          navLive: "Live-Projekte",
+          railRole: "Full-Stack-Webentwickler · Open Source und KI-gestützte Produkte",
+          labelLocation: "Standort",
+          valueLocation: "Kornwestheim · 48° 51' 54\" N, 9° 11' 9\" O",
+          labelFocus: "Fokus",
+          valueFocus: "Websites, Content-Systeme, Open-Source-Werkzeuge und schnelle Prototypen",
+          railGithub: "GitHub-Profil",
+          heroEyebrow: "Entwickler-Portfolio · 2026",
+          heroTitle: "Ich löse Probleme mit klarer Architektur und sauberem Code.",
+          heroLead: "Mit CSS-Designsystemen, modularen PHP/CodeIgniter-4-Anwendungen, Vue 3 sowie Astro und TinaCMS entwickle ich schnelle, wartbare und barrierefreie Webprodukte. Unten findest du meine Open-Source-Projekte und laufenden Anwendungen.",
+          featuredEyebrow: "Open Source & Fokusarbeiten",
+          featuredTitle: "Projekte mit öffentlichem Quellcode",
+          liveEyebrow: "Produkte und Vereinsseiten",
+          liveTitle: "Weitere Live-Projekte",
+          countFeaturedUnit: "PROJEKTE",
+          countLiveUnit: "LIVE",
+          liveDemo: "Live-Demo",
+          viewCode: "Quellcode",
+          footerCopy: "© 2026 Cüneyt Kaya · Websites, Content-Systeme, Open Source.",
+          themeToLight: "Zum hellen Modus wechseln",
+          themeToDark: "Zum dunklen Modus wechseln",
+          emptyMsg: "Derzeit sind keine Projektdaten verfügbar.",
+          errorMsg: "Projektdaten konnten nicht geladen werden. Bitte Seite neu laden."
+        }
+      };
+
+      var cachedData = null;
+      var currentLang = detectInitialLang();
+
+      function detectInitialLang() {
+        try {
+          var params = new URLSearchParams(window.location.search);
+          var q = params.get("lang");
+          if (q === "de" || q === "tr") return q;
+          var saved = localStorage.getItem("ck-lang");
+          if (saved === "de" || saved === "tr") return saved;
+        } catch (e) {}
+        var navLang = (navigator.language || "tr").toLowerCase();
+        return navLang.indexOf("de") === 0 ? "de" : "tr";
+      }
+
       function lucideIcon(symbolId, extraClass) {
         var svg = document.createElementNS(SVG_NS, "svg");
         svg.setAttribute("class", "icon " + (extraClass || "icon-sm"));
@@ -761,6 +911,14 @@
       var toggle = document.getElementById("theme-toggle");
       var metaTheme = document.getElementById("meta-theme-color");
 
+      function updateThemeButtonLabel() {
+        if (!toggle) return;
+        var isDark = root.getAttribute("data-theme") === "dark";
+        var copy = I18N[currentLang];
+        toggle.setAttribute("aria-pressed", String(isDark));
+        toggle.setAttribute("aria-label", isDark ? copy.themeToLight : copy.themeToDark);
+      }
+
       function applyTheme(theme, persist) {
         var isDark = theme === "dark";
         if (isDark) {
@@ -771,10 +929,7 @@
         if (metaTheme) {
           metaTheme.setAttribute("content", isDark ? "#0a1a26" : "#f7f2e8");
         }
-        if (toggle) {
-          toggle.setAttribute("aria-pressed", String(isDark));
-          toggle.setAttribute("aria-label", isDark ? "Açık temaya geç" : "Koyu temaya geç");
-        }
+        updateThemeButtonLabel();
         if (persist) {
           try { localStorage.setItem("ck-theme", theme); } catch (e) {}
         }
@@ -789,6 +944,45 @@
         });
       }
 
+      /* Language switcher */
+      function applyLanguage(lang, persist) {
+        currentLang = lang === "de" ? "de" : "tr";
+        var copy = I18N[currentLang];
+        root.setAttribute("lang", currentLang);
+        document.title = copy.pageTitle;
+        var metaDesc = document.getElementById("meta-description");
+        if (metaDesc) metaDesc.setAttribute("content", copy.pageDesc);
+
+        document.querySelectorAll("[data-i18n]").forEach(function (el) {
+          var key = el.getAttribute("data-i18n");
+          if (copy[key]) el.textContent = copy[key];
+        });
+
+        document.querySelectorAll("[data-lang-btn]").forEach(function (btn) {
+          var active = btn.getAttribute("data-lang-btn") === currentLang;
+          btn.setAttribute("aria-pressed", String(active));
+        });
+
+        updateThemeButtonLabel();
+
+        if (persist) {
+          try { localStorage.setItem("ck-lang", currentLang); } catch (e) {}
+        }
+
+        if (cachedData) {
+          renderProjects(cachedData);
+        }
+      }
+
+      document.querySelectorAll("[data-lang-btn]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var lang = btn.getAttribute("data-lang-btn");
+          if (lang && lang !== currentLang) {
+            applyLanguage(lang, true);
+          }
+        });
+      });
+
       /* Project rendering */
       function actionLink(text, href, iconId) {
         var a = document.createElement("a");
@@ -801,7 +995,23 @@
         return a;
       }
 
-      function projectCard(p, index) {
+      function localizedProject(p) {
+        if (currentLang === "de" && p.de) {
+          return {
+            title: p.de.title || p.title || p.name,
+            category: p.de.category || p.category,
+            provider: p.de.provider || p.provider,
+            description: p.de.description || p.description,
+            url: p.url,
+            repo: p.repo
+          };
+        }
+        return p;
+      }
+
+      function projectCard(raw, index) {
+        var p = localizedProject(raw);
+        var copy = I18N[currentLang];
         var card = document.createElement("article");
         card.className = "card";
 
@@ -809,7 +1019,7 @@
         top.className = "card-top";
         var num = document.createElement("span");
         num.className = "number";
-        num.textContent = String(index + 1).padStart(2, "0") + " / " + (p.category || "WEB PROJESİ");
+        num.textContent = String(index + 1).padStart(2, "0") + " / " + (p.category || "WEB");
         var tag = document.createElement("span");
         tag.className = "tag";
         tag.textContent = (p.provider || "").toUpperCase();
@@ -817,15 +1027,15 @@
         top.appendChild(tag);
 
         var title = document.createElement("h3");
-        title.textContent = p.title || p.name;
+        title.textContent = p.title || raw.name;
 
         var desc = document.createElement("p");
         desc.textContent = p.description || "";
 
         var links = document.createElement("div");
         links.className = "card-links";
-        if (p.url) links.appendChild(actionLink("Canlı demo", p.url, "lucide-external-link"));
-        if (p.repo) links.appendChild(actionLink("Kodu incele", p.repo, "lucide-code-2"));
+        if (p.url) links.appendChild(actionLink(copy.liveDemo, p.url, "lucide-external-link"));
+        if (p.repo) links.appendChild(actionLink(copy.viewCode, p.repo, "lucide-code-2"));
 
         card.appendChild(top);
         card.appendChild(title);
@@ -837,11 +1047,40 @@
       function showMessage(message) {
         var grid = document.getElementById("project-grid");
         if (!grid) return;
+        var existing = document.getElementById("portfolio-note");
+        if (existing) existing.remove();
         var note = document.createElement("p");
+        note.id = "portfolio-note";
         note.className = "note";
         note.textContent = message;
         grid.parentNode.insertBefore(note, grid.nextSibling);
       }
+
+      function renderProjects(data) {
+        var copy = I18N[currentLang];
+        var grid = document.getElementById("project-grid");
+        var secondary = document.getElementById("secondary-grid");
+        var count = document.getElementById("live-count");
+        var secondaryCount = document.getElementById("secondary-count");
+
+        if (grid) grid.textContent = "";
+        if (secondary) secondary.textContent = "";
+
+        var featured = (data.projects || []).filter(function (p) { return p.group === "featured"; });
+        var live = (data.projects || []).filter(function (p) { return p.group === "live"; });
+
+        featured.forEach(function (p, i) { grid.appendChild(projectCard(p, i)); });
+        live.forEach(function (p, i) { secondary.appendChild(projectCard(p, i)); });
+
+        if (count) count.textContent = String(featured.length).padStart(2, "0") + " / " + copy.countFeaturedUnit;
+        if (secondaryCount) secondaryCount.textContent = String(live.length).padStart(2, "0") + " / " + copy.countLiveUnit;
+
+        if (!(data.projects || []).length) {
+          showMessage(copy.emptyMsg);
+        }
+      }
+
+      applyLanguage(currentLang, false);
 
       fetch("data/projects.json", { cache: "no-store" })
         .then(function (res) {
@@ -849,26 +1088,11 @@
           return res.json();
         })
         .then(function (data) {
-          var grid = document.getElementById("project-grid");
-          var secondary = document.getElementById("secondary-grid");
-          var count = document.getElementById("live-count");
-          var secondaryCount = document.getElementById("secondary-count");
-
-          var featured = (data.projects || []).filter(function (p) { return p.group === "featured"; });
-          var live = (data.projects || []).filter(function (p) { return p.group === "live"; });
-
-          featured.forEach(function (p, i) { grid.appendChild(projectCard(p, i)); });
-          live.forEach(function (p, i) { secondary.appendChild(projectCard(p, i)); });
-
-          if (count) count.textContent = String(featured.length).padStart(2, "0") + " / PROJE";
-          if (secondaryCount) secondaryCount.textContent = String(live.length).padStart(2, "0") + " / CANLI";
-
-          if (!(data.projects || []).length) {
-            showMessage("Şu anda listelenecek proje verisi yok.");
-          }
+          cachedData = data;
+          renderProjects(data);
         })
         .catch(function () {
-          showMessage("Proje verisi şu anda yüklenemedi; sayfayı yenilemeyi dene.");
+          showMessage(I18N[currentLang].errorMsg);
         });
     })();
   </script>

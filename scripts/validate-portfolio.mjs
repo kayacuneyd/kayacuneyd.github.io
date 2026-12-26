@@ -1,7 +1,11 @@
 import { readFileSync, existsSync } from 'node:fs';
 import assert from 'node:assert/strict';
 
-const data = JSON.parse(readFileSync(new URL('../data/projects.json', import.meta.url), 'utf8'));
+const rawJson = readFileSync(new URL('../data/projects.json', import.meta.url), 'utf8');
+assert.ok(!rawJson.includes('\u2014'), 'data/projects.json must not contain em-dash characters');
+assert.ok(!rawJson.includes('\u2197'), 'data/projects.json must not contain Unicode arrow characters');
+
+const data = JSON.parse(rawJson);
 const expected = new Set([
   'vereinskit',
   'ckcss',
@@ -22,6 +26,7 @@ assert.equal(data.projects.length, expected.size, 'Exactly twelve selected proje
 for (const project of data.projects) {
   assert.ok(expected.delete(project.name), `Unexpected or duplicate project: ${project.name}`);
   assert.ok(project.title && project.description && project.category && project.provider);
+  assert.ok(project.de && project.de.title && project.de.description && project.de.category && project.de.provider, `Missing German translation for ${project.name}`);
   assert.ok(['featured', 'live'].includes(project.group));
   if (project.repo) {
     assert.equal(new URL(project.repo).origin, 'https://github.com');
@@ -44,4 +49,4 @@ assert.ok(!html.includes('\u2014'), 'index.html must not contain em-dash charact
 assert.ok(!html.includes('\u2197'), 'index.html must not contain Unicode arrow characters');
 assert.ok(existsSync(new URL('../assets/profile.jpg', import.meta.url)), 'Profile photo assets/profile.jpg must exist');
 
-console.log('Portfolio data validated: 6 featured, 6 live projects, clean typography and Lucide icons.');
+console.log('Portfolio data validated: 6 featured, 6 live projects, TR/DE translations, Lucide icons.');

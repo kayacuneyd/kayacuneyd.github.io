@@ -6,6 +6,12 @@
       "category": "ASTRO 5 / TINACMS",
       "provider": "AÇIK KAYNAK",
       "description": "Dernek ve spor kulüpleri (e.V.) için çok dilli (DE/TR), Tailwind CSS v4, TinaCMS şeması, light/dark tema ve otomatik testli açık kaynak Astro şablonu.",
+      "de": {
+        "title": "VereinsKit Starter",
+        "category": "ASTRO 5 / TINACMS",
+        "provider": "OPEN SOURCE",
+        "description": "Zweisprachiges (DE/TR) Open-Source-Starter-Template für Vereine und Sportclubs (e.V.) mit Astro 5, Tailwind CSS v4, TinaCMS-Schema, Hell/Dunkel-Modus und automatisierten Tests."
+      },
       "url": null,
       "repo": "https://github.com/kayacuneyd/vereinskit",
       "group": "featured"
@@ -16,6 +22,12 @@
       "category": "CSS KÜTÜPHANESİ",
       "provider": "AÇIK KAYNAK",
       "description": "Build gerektirmeyen, erişilebilir CSS-first UI temeli. Dağıtım paketi, kullanım dokümanları ve otomatik tarayıcı kontrolleriyle geliştirildi.",
+      "de": {
+        "title": "CKCSS",
+        "category": "CSS-BIBLIOTHEK",
+        "provider": "OPEN SOURCE",
+        "description": "Barrierefreie CSS-first UI-Grundlage ohne Build-Schritt. Entwickelt mit Distributionspaket, Dokumentation und automatisierten Browser-Prüfungen."
+      },
       "url": null,
       "repo": "https://github.com/kayacuneyd/ckcss",
       "group": "featured"
@@ -26,6 +38,12 @@
       "category": "PHP / CODEIGNITER 4",
       "provider": "AÇIK KAYNAK",
       "description": "CodeIgniter 4 ile modüler CMS mimarisi: içerik, yetki ve yönetim paneli. 146 otomatik test ve PHP 8.2 / 8.4 CI hattı.",
+      "de": {
+        "title": "KayaCMS",
+        "category": "PHP / CODEIGNITER 4",
+        "provider": "OPEN SOURCE",
+        "description": "Modulares CMS auf Basis von CodeIgniter 4 für Inhalte, Rechteverwaltung und Admin-Bereich. Mit 146 automatisierten Tests und CI für PHP 8.2 bis 8.4."
+      },
       "url": null,
       "repo": "https://github.com/kayacuneyd/kayacms",
       "group": "featured"
@@ -36,6 +54,12 @@
       "category": "WEB COMPONENTS / JS",
       "provider": "CANLI DEMO",
       "description": "Harici framework olmadan Web Components ile geliştirilen özgeçmiş oluşturucu, canlı önizleme ve yazdırma/PDF akışı.",
+      "de": {
+        "title": "Resume Builder",
+        "category": "WEB COMPONENTS / JS",
+        "provider": "LIVE-DEMO",
+        "description": "Lebenslauf-Generator mit Web Components ohne externes Framework, inklusive Live-Vorschau und Druck-/PDF-Ausgabe."
+      },
       "url": "https://resume.kayacuneyt.com",
       "repo": "https://github.com/kayacuneyd/resume-builder",
       "group": "featured"
@@ -46,6 +70,12 @@
       "category": "VUE 3",
       "provider": "CANLI DEMO",
       "description": "Hava durumuna göre kıyafet önerisi sunan Vue uygulaması. Open-Meteo ile anahtarsız şehir araması, hata durumları ve otomatik testler.",
+      "de": {
+        "title": "Bugün Ne Giyeyim?",
+        "category": "VUE 3",
+        "provider": "LIVE-DEMO",
+        "description": "Vue-Anwendung für wetterbasierte Kleidungsempfehlungen. Mit Open-Meteo-Stadtsuche ohne API-Key, Fehlerzuständen und automatisierten Tests."
+      },
       "url": "https://bugunnegiyeyim.vercel.app",
       "repo": "https://github.com/kayacuneyd/bugun-ne-giyeyim",
       "group": "featured"
@@ -56,6 +86,12 @@
       "category": "VANILLA JS",
       "provider": "CANLI DEMO",
       "description": "Halı saha oyuncularını iki dengeli takıma ayıran araç. Güvenli DOM işleme, otomatik testler ve Netlify dağıtımı.",
+      "de": {
+        "title": "Kunstrasenfussball",
+        "category": "VANILLA JS",
+        "provider": "LIVE-DEMO",
+        "description": "Werkzeug zum fairen Aufteilen von Freizeitfußball-Spielern in zwei ausgeglichene Teams. Mit sicherer DOM-Ausgabe, Tests und Netlify-Deployment."
+      },
       "url": "https://kunstrasenfussball.netlify.app/",
       "repo": "https://github.com/kayacuneyd/kunstrasenfussball",
       "group": "featured"
@@ -66,6 +102,12 @@
       "category": "PHP / WEB APP",
       "provider": "CANLI ÜRÜN",
       "description": "Bağlantıları tek profil sayfasında toplayan, tema seçimi ve kısa bağlantı desteği sunan web uygulaması.",
+      "de": {
+        "title": "bunlar.online",
+        "category": "PHP / WEB-APP",
+        "provider": "LIVE-PRODUKT",
+        "description": "Webanwendung für Link-in-Bio-Profilseiten mit Themenauswahl und Kurzlink-Verwaltung."
+      },
       "url": "https://bunlar.online/",
       "repo": "https://github.com/kayacuneyd/bunlar.online",
       "group": "live"
@@ -76,6 +118,12 @@
       "category": "ASTRO 6 / TINACMS",
       "provider": "CANLI DEMO",
       "description": "Astro, TinaCMS ve Tailwind v4 ile spor kulübü için geliştirilen yüksek performanslı dernek web sitesi.",
+      "de": {
+        "title": "TSV Werdohl 1989 e.V.",
+        "category": "ASTRO 6 / TINACMS",
+        "provider": "LIVE-DEMO",
+        "description": "Schnelle Konzept- und Demo-Website für einen Sportverein auf Basis von Astro, TinaCMS und Tailwind CSS v4."
+      },
       "url": "https://tsv-werdohl-demo.vercel.app",
       "repo": null,
       "group": "live"
@@ -86,6 +134,12 @@
       "category": "ASTRO / TINACMS",
       "provider": "CANLI DEMO",
       "description": "Kornwestheim Türk Kültür Merkezi e.V. için Astro ve TinaCMS tabanlı, içerik yönetimi kolay topluluk sitesi.",
+      "de": {
+        "title": "Türkisches Kulturzentrum Kornwestheim",
+        "category": "ASTRO / TINACMS",
+        "provider": "LIVE-DEMO",
+        "description": "Community-Website für das Türkische Kulturzentrum Kornwestheim e.V. mit Astro und einfacher Inhaltspflege über TinaCMS."
+      },
       "url": "https://tuerk-kulturzentrum-kornwestheim.vercel.app",
       "repo": null,
       "group": "live"
@@ -96,6 +150,12 @@
       "category": "TYPESCRIPT / WEB",
       "provider": "CANLI SİTE",
       "description": "Koli, palet ve ticari yük taşımacılığı hizmeti için TypeScript ile geliştirilen modern kurumsal web sitesi.",
+      "de": {
+        "title": "Bonus Nakliyat",
+        "category": "TYPESCRIPT / WEB",
+        "provider": "LIVE-WEBSITE",
+        "description": "Moderne Unternehmenswebsite mit TypeScript für Paket-, Paletten- und gewerbliche Transportdienstleistungen."
+      },
       "url": "https://bonusnakliyat.vercel.app/",
       "repo": "https://github.com/kayacuneyd/bonusnakliyat",
       "group": "live"
@@ -106,6 +166,12 @@
       "category": "NEXT.JS / TYPESCRIPT",
       "provider": "CANLI ÜRÜN",
       "description": "Çok dilli emlak arama ve listeleme deneyimi için geliştirilen Next.js web uygulaması.",
+      "de": {
+        "title": "Xpatly",
+        "category": "NEXT.JS / TYPESCRIPT",
+        "provider": "LIVE-PRODUKT",
+        "description": "Mehrsprachige Immobilien-Webanwendung für Suche und Inserate auf Basis von Next.js und TypeScript."
+      },
       "url": "https://nextjs-xpatly.vercel.app/en",
       "repo": null,
       "group": "live"
@@ -116,6 +182,12 @@
       "category": "PHP / CODEIGNITER 4",
       "provider": "CANLI SİTE",
       "description": "Yazılar, projeler, notlar ve sesli denemeler için CodeIgniter 4 tabanlı kişisel dijital arşiv.",
+      "de": {
+        "title": "Kayacuneyt.com",
+        "category": "PHP / CODEIGNITER 4",
+        "provider": "LIVE-WEBSITE",
+        "description": "Persönliches digitales Archiv für Artikel, Projekte, Notizen und Audio-Beiträge auf Basis von CodeIgniter 4."
+      },
       "url": "https://kayacuneyt.com/",
       "repo": null,
       "group": "live"
