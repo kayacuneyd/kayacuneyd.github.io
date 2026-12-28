@@ -18,7 +18,7 @@ const expected = new Set([
   'tuerk-kulturzentrum-kornwestheim',
   'bonusnakliyat',
   'nextjs-xpatly',
-  'kayacuneyt.com',
+  'alinainnenausbau',
 ]);
 
 assert.equal(data.projects.length, expected.size, 'Exactly twelve selected projects should appear');
@@ -48,5 +48,7 @@ const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
 assert.ok(!html.includes('\u2014'), 'index.html must not contain em-dash characters');
 assert.ok(!html.includes('\u2197'), 'index.html must not contain Unicode arrow characters');
 assert.ok(existsSync(new URL('../assets/profile.jpg', import.meta.url)), 'Profile photo assets/profile.jpg must exist');
+assert.ok(!rawJson.includes('kayacuneyt.com'), 'data/projects.json must not reference kayacuneyt.com');
+assert.ok(!html.includes('kayacuneyt.com'), 'index.html must not reference kayacuneyt.com');
 
 console.log('Portfolio data validated: 6 featured, 6 live projects, TR/DE translations, Lucide icons.');

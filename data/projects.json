@@ -60,7 +60,7 @@
         "provider": "LIVE-DEMO",
         "description": "Lebenslauf-Generator mit Web Components ohne externes Framework, inklusive Live-Vorschau und Druck-/PDF-Ausgabe."
       },
-      "url": "https://resume.kayacuneyt.com",
+      "url": "https://ck-resume-builder.netlify.app",
       "repo": "https://github.com/kayacuneyd/resume-builder",
       "group": "featured"
     },
@@ -177,18 +177,18 @@
       "group": "live"
     },
     {
-      "name": "kayacuneyt.com",
-      "title": "Kayacuneyt.com",
-      "category": "PHP / CODEIGNITER 4",
-      "provider": "CANLI SİTE",
-      "description": "Yazılar, projeler, notlar ve sesli denemeler için CodeIgniter 4 tabanlı kişisel dijital arşiv.",
+      "name": "alinainnenausbau",
+      "title": "ALINA Innen- & Ausbau",
+      "category": "REACT / HANDWERK",
+      "provider": "CANLI DEMO",
+      "description": "İç mekân ve tadilat hizmetleri sunan zanaat işletmesi için React ile geliştirilen tanıtım sitesi: hizmetler, referanslar ve iletişim.",
       "de": {
-        "title": "Kayacuneyt.com",
-        "category": "PHP / CODEIGNITER 4",
-        "provider": "LIVE-WEBSITE",
-        "description": "Persönliches digitales Archiv für Artikel, Projekte, Notizen und Audio-Beiträge auf Basis von CodeIgniter 4."
+        "title": "ALINA Innen- & Ausbau",
+        "category": "REACT / HANDWERK",
+        "provider": "LIVE-DEMO",
+        "description": "Mit React umgesetzte Website für einen Handwerksbetrieb für Innenausbau und Renovierung mit Leistungen, Referenzen und Kontakt."
       },
-      "url": "https://kayacuneyt.com/",
+      "url": "https://alinainnenausbau.netlify.app",
       "repo": null,
       "group": "live"
     }
